@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcf8ef">
+<meta name="robots" content="noindex">
+<title>Hotel Mudita · Menu downloads</title>
+<style>
+@font-face{font-family:Logo;src:url('CormorantGaramond_700Bold.woff');font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url('DMSans_400Regular.woff');font-display:swap}
+@font-face{font-family:DM;src:url('DMSans_700Bold.woff');font-weight:700;font-display:swap}
+@font-face{font-family:Book;src:url('Fraunces_400Regular.woff');font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fcf8ef;color:#112e42;font:1rem/1.45 DM,Arial,sans-serif}
+header{background:#ffebc7 url(dawn.webp) no-repeat bottom center/100% auto;text-align:center;border-bottom:4px solid #112e42;height:clamp(190px,23vw,310px);display:grid;align-content:center;padding-bottom:clamp(45px,6vw,90px)}
+header span{letter-spacing:.4em;font-size:.8rem;color:#942f19;font-weight:bold}
+header strong{font:700 clamp(64px,8vw,96px)/.95 Logo,Georgia,serif;letter-spacing:-.05em}
+a{color:inherit;text-underline-offset:4px}
+main{max-width:600px;padding:0 20px 38px;margin:auto}
+h1{font:normal clamp(28px,7.2vw,38px)/1.2 Book,Georgia,serif;letter-spacing:-.04em;text-align:center;margin:30px 0 20px}
+small{color:#51616a;font-size:.875rem}
+a[download]{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;padding:14px 5px;border-bottom:1px solid #d9cdb6}
+a[download]::after{content:"↓";font-size:1.5rem;line-height:1;font-weight:bold;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#f1e6d4;color:#a63920;flex-shrink:0}
+b,small{display:block}
+a.pack{background:#112e42;color:#fff4d9;border-radius:14px;padding:17px 16px;margin-bottom:6px}
+.pack small{color:#e6dcca;margin-top:3px}
+a[download]:hover::after{background:#a63920;color:white}
+a:focus-visible{outline:3px solid #a63920;outline-offset:3px}
+p{text-align:center;color:#52616a;font-size:.91rem;max-width:45ch;margin:19px auto}
+.back{display:block;margin:auto;text-align:center;color:#a63920;font-weight:bold;padding:10px}
+@media(max-width:570px){header{background-image:linear-gradient(#ffebc7 0%,transparent 23%),url(dawn.webp);background-size:100% 38vw,100% 38vw;height:194px;padding-bottom:62px}h1{margin-top:24px}}
+</style>
+</head>
+<body>
+<header><span>HOTEL</span><strong>Mudita</strong></header>
+<main>
+<h1>Menu downloads</h1>
+<a class="pack" download href="save/Hotel-Mudita-Menu-Pack.zip"><div><b>Download all five files</b><small>Compact ZIP · 2.9 MB · Includes the offline menu</small></div></a>
+<a download href="save/Hotel-Mudita-Day.pdf"><div><b>Day menu</b><small>PDF · 4 pages · 977 KB</small></div></a>
+<a download href="save/Hotel-Mudita-Night.pdf"><div><b>Night menu</b><small>PDF · 4 pages · 852 KB</small></div></a>
+<a download href="save/Hotel-Mudita-QR.png"><div><b>Menu QR code</b><small>PNG · 1248 × 1248 px · 20 KB</small></div></a>
+<a download href="save/Hotel-Mudita-Table-Card.pdf"><div><b>Printable table card</b><small>PDF · A6 · 511 KB</small></div></a>
+<p>For offline use, extract the ZIP and open Hotel-Mudita-Offline.html in your browser.</p>
+<a href="/" class="back">Open the live menu</a>
+</main>
+</body>
+</html>
